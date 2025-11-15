@@ -1,0 +1,4 @@
+flask
+vosk
+soundfile
+ffmpeg-python
